@@ -1,0 +1,49 @@
+@use '../abstracts';
+
+.header {
+    background: abstracts.$color-1;
+    padding-top: 42px;
+
+    &__inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    &__nav {
+        margin-left: 36px;
+        .nav__list {
+            display: flex;
+            column-gap: 48px;
+        }
+
+        @include abstracts.respond(tablet) {
+            display: none;
+        }
+    }
+    
+    &__actions {
+        display: flex;
+        align-items: center;
+        column-gap: 28px;
+
+        @include abstracts.respond(tablet) {
+            display: none;
+        }
+    }
+
+    &__menu {
+        display: none;
+
+        @include abstracts.respond(tablet) {
+            display: block;
+            cursor: pointer;
+        }
+    }
+    
+    &__btn {
+        background: abstracts.$color-4;
+    }
+}
+
+

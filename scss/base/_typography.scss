@@ -1,0 +1,90 @@
+@use "../abstracts";
+
+.heading-1 {
+  font-size: 7rem;
+  font-weight: 700;
+  line-height: 114.286%;
+
+  @include abstracts.respond(tablet) {
+    font-size: 5rem;
+  }
+
+  @include abstracts.respond(mobile) {
+    font-size: 3.6rem;
+  }
+}
+
+.heading-2 {
+  font-size: 4.2rem;
+  font-weight: 700;
+  line-height: 123.81%;
+
+  @include abstracts.respond(tablet) {
+    font-size: 3.2rem;
+  }
+
+  @include abstracts.respond(mobile) {
+    font-size: 2.4rem;
+  }
+}
+
+.heading-3 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 150%;
+
+  @include abstracts.respond(tablet) {
+    font-size: 1.8rem;
+  }
+
+  @include abstracts.respond(mobile) {
+    font-size: 1.6rem;
+  }
+}
+
+%para {
+  color: abstracts.$color-6;
+  font-weight: 400;
+}
+
+.para-1 {
+  @extend %para;
+  font-size: 1.8rem;
+  line-height: 166.667%;
+
+  @include abstracts.respond(tablet) {
+    font-size: 1.6rem;
+  }
+
+  @include abstracts.respond(mobile) {
+    font-size: 1.4rem;
+  }
+}
+
+.para-2 {
+  @extend %para;
+  font-size: 1.6rem;
+  line-height: 175%;
+
+  @include abstracts.respond(tablet) {
+    font-size: 1.4rem;
+  }
+
+  @include abstracts.respond(mobile) {
+    font-size: 1.3rem;
+  }
+}
+
+.para-3 {
+  @extend %para;
+  font-size: 1.4rem;
+  line-height: 171.429%;
+
+  @include abstracts.respond(tablet) {
+    font-size: 1.3rem;
+  }
+
+  @include abstracts.respond(mobile) {
+    font-size: 1.2rem;
+  }
+}

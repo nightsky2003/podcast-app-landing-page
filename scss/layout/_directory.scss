@@ -1,0 +1,134 @@
+@use "../abstracts";
+
+.directory {
+    margin-top: 205px;
+
+    @include abstracts.respond(tablet) {
+        margin-top: 131px;
+    }
+
+    &__content {
+        max-width: 470px;
+
+        @include abstracts.respond(tablet) {
+            margin-top: 69px;
+            max-width: initial;
+        }
+    }
+
+    &__underline-img {
+        bottom: -8px;
+        left: -5px;
+    }
+
+    &__desc {
+        margin: 18px 0 38px;
+
+        @include abstracts.respond(tablet) {
+            margin: 12px 0 28px;
+        }
+    }
+
+    &__btn {
+        column-gap: 8px;
+    }
+
+    &__media {
+        position: relative;
+        width: fit-content;
+        height: fit-content;
+        margin: auto;
+    }
+
+    &__icon {
+        position: absolute;
+
+        &--apple {
+            width: 148px;
+            top: -56px;
+            left: 43px;
+
+            @include abstracts.respond(tablet) {
+                width: 118px;
+                top: -43px;
+                left: 35px;
+            }
+
+            @include abstracts.respond(mobile) {
+                width: 89px;
+                top: -31px;
+                left: 28px;
+            }
+        }
+
+        &--spotify {
+            width: 126px;
+            bottom: -56px;
+            left: 27px;
+
+            @include abstracts.respond(tablet) {
+                width: 100px;
+                bottom: -43px;
+                left: 23px;
+            }
+
+            @include abstracts.respond(mobile) {
+                width: 75px;
+                bottom: -31px;
+                left: 19px;
+            }
+        }
+
+        &--soundcloud {
+            width: 100px;
+            top: 0;
+            right: -141px;
+
+            @include abstracts.respond(tablet) {
+                width: 79px;
+                right: -111px;
+            }
+
+            @include abstracts.respond(mobile) { 
+                width: 58px;
+                right: -81px;
+            }
+        }
+
+        &--google {
+            width: 138px;
+            bottom: -16px;
+            right: -93px;
+
+            @include abstracts.respond(tablet) {
+                width: 110px;
+                bottom: -12px;
+                right: -73px;
+            }
+
+            @include abstracts.respond(mobile) {
+                width: 82px;
+                bottom: -7px;
+                right: -53px;
+            }
+        }
+
+        &--pocket {
+            width: 80px;
+            top: 108px;
+            left: -142px;
+
+            @include abstracts.respond(tablet) {
+                width: 64px;
+                top: 87px;
+                left: -112px;
+            }
+
+            @include abstracts.respond(mobile) {
+                width: 48px;
+                top: 67px;
+                left: -82px;
+            }
+        }
+    }
+}

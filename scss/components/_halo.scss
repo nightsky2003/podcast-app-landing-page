@@ -1,0 +1,20 @@
+@use '../abstracts';
+
+.halo {
+    width: 287px;
+    height: 287px;
+    border-radius: 50%;
+    opacity: 0.4;
+    background: abstracts.$color-2;
+    filter: blur(129px);
+
+    @include abstracts.respond(tablet) {
+        width: 231px;
+        height: 231px;
+    } 
+
+    @include abstracts.respond(mobile) {
+        width: 176px;
+        height: 176px;
+    }
+}

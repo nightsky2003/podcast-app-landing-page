@@ -1,0 +1,56 @@
+@use '../abstracts';
+
+%flexCenter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-text-1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    line-height: 166.667%; /* 166.667% */
+}
+
+.btn-text-2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    line-height: 175%; /* 175% */
+}
+
+.btn-text-3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 171.429%; /* 171.429% */
+}
+
+%btn-solid {
+    @extend %flexCenter;
+    background: abstracts.$color-3;
+    color: #fff;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}
+
+.btn-solid-1 {
+    @extend %btn-solid;
+    @extend .btn-text-1;
+    width: 157px;
+    height: 64px;
+    border-radius: 8px;
+}
+
+.btn-solid-2 {
+    @extend %btn-solid;
+    @extend .btn-text-2;
+    width: 116px;
+    height: 48px;
+    border-radius: 6px;
+}
+
+.btn-solid-3 {
+    @extend %btn-solid;
+    @extend .btn-text-3;   
+}

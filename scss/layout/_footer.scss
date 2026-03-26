@@ -1,0 +1,83 @@
+@use '../abstracts';
+
+.footer {
+    padding: 104px 0 38px;
+    background: abstracts.$color-1;
+
+    @include abstracts.respond(tablet) {
+        padding-top: 54px;
+        padding-bottom: 50px;
+    }
+
+    &__inner {
+        display: flex;
+        justify-content: space-between;
+
+        @include abstracts.respond(tablet) {
+            flex-direction: column;
+            row-gap: 38px;
+        }
+
+        @include abstracts.respond(mobile) {
+            padding: 0 17px;
+        }
+    }
+
+    &__copyright {
+        margin-top: 14px;
+        max-width: 270px;
+
+        @include abstracts.respond(tablet) {
+            max-width: initial;
+        }
+    }
+
+    &__socials {
+        margin-top: 18px;
+        display: flex;
+        column-gap: 14px;
+    }
+
+    &__social {
+        transition: 0.25s;
+
+        &:hover {
+            color: abstracts.$color-3;
+       }
+    }
+
+    &__links {
+        display: flex;
+        column-gap: 90px;
+
+        @include abstracts.respond(tablet) {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            column-gap: initial;
+        }
+
+        @include abstracts.respond(mobile) {
+            grid-template-columns: 1fr;
+            row-gap: 38px;
+        }
+    }
+
+    &__title {
+        margin-bottom: 24px;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        row-gap: 16px;
+    }
+
+    &__platforms {
+        display: flex;
+        gap: 16px;
+
+        @include abstracts.respond(tablet) {
+            flex-wrap: wrap;
+        }
+    }
+}

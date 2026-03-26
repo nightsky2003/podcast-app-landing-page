@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PodStream | A New Era of Podcasting</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon//favicon.svg" />
+    <link rel="shortcut icon" href="./assets/favicon//favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon//apple-touch-icon.png" />
+    <link rel="manifest" href="./assets/favicon//site.webmanifest" />
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="./assets/fonts/stylesheet.css">
+
+    <!-- Bootstrap CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="/">
+                    <img src="./assets/img/logo.svg" alt="Babble Logo">
+                </a>
+                <nav class="header__nav">
+                    <ul class="nav__list">
+                        <li><a href="#" class="para-2" class="nav__link para-2">Episodes</a></li>
+                        <li><a href="#" class="nav__link para-2">Trending</a></li>
+                        <li>
+                            <a href="#" class="nav__link para-2">Category</a>
+                        </li>
+                        <li><a href="#" class="nav__link para-2">Blog</a></li>
+                    </ul>
+                </nav>
+                <div class="header__actions">
+                    <a href="#" class="btn-text-2 header__link">Log in</a>
+                    <a href="#" class="btn-solid-2 header__btn">Sign up</a>
+                </div>
+                <img src="./assets/icons/menu.svg" alt="" class="header__menu" id="menuToggle">
+            </div>
+        </div>
+    </header>
+
+    <div class="responsive-menu-overlay" id="responsiveMenu">
+        <div class="responsive-menu-header">
+            <a href="/">
+                <img src="./assets/img/logo.svg" alt="Babble Logo">
+            </a>
+            <img src="./assets/icons/close.svg" alt="Close" class="responsive-menu-close" id="menuClose">
+        </div>
+        <div class="responsive-menu-content">
+            <nav class="responsive-menu-nav">
+                <ul class="responsive-nav__list">
+                    <li class="responsive-nav__item">
+                        <a href="#" class="responsive-nav__link para-2">Episodes</a>
+                    </li>
+                    <li class="responsive-nav__item">
+                        <a href="#" class="responsive-nav__link para-2">Trending</a>
+                    </li>
+                    <li class="responsive-nav__item">
+                        <a href="#" class="responsive-nav__link para-2">Category</a>
+                    </li>
+                    <li class="responsive-nav__item">
+                        <a href="#" class="responsive-nav__link para-2">Blog</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="responsive-menu-actions">
+                <a href="#" class="btn-text-2 responsive-btn-outline">Log in</a>
+                <a href="#" class="btn-solid-2 responsive-btn-solid">Sign up</a>
+            </div>
+        </div>
+    </div>
+    
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-3 col-6 align-self-start">
+                        <div class="hero__card">
+                            <div class="hero__image-wrapper">
+                                <img src="./assets/img/person-01.png" alt="Podcast listener" class="hero__image">
+                            </div>
+                            <img src="./assets/img/audio-player.svg" alt="" class="hero__audio-image">
+                            <div class="hero__info-listener">
+                                <p class="hero__title">Podcast listener</p>
+                                <div class="hero__avatars">
+                                    <img src="./assets/img/avatar-01.svg" alt="Avatar 1" class="hero__avatar">
+                                    <img src="./assets/img/avatar-02.svg" alt="Avatar 2" class="hero__avatar">
+                                    <img src="./assets/img/avatar-03.svg" alt="Avatar 3" class="hero__avatar">
+                                    <span class="hero__count hero__avatar">+50K</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-6 align-self-start">
+                        <div class="hero__card hero__card--second">
+                            <div class="hero__badge-wrapper">
+                                <span class="hero__badge">
+                                    <span class="hero__number">500+</span>
+                                    <span class="hero__text">Podcasts</span>
+                                </span>
+                            </div>
+                            <img src="./assets/img/decor-01.svg" alt="" class="hero__decor">
+                            <img src="./assets/img/decor-01.svg" alt="" class="hero__decor">
+                            <div class="hero__icons">
+                                <img src="./assets/icons/spotify.svg" alt="Spotify" class="hero__icon">
+                                <img src="./assets/icons/google-podcast.svg" alt="Google Podcasts"
+                                    class="hero__icon">
+                                <img src="./assets/icons/apple-podcast.svg" alt="Apple Podcasts"
+                                    class="hero__icon">
+                            </div>
+                            <div class="hero__image-wrapper">
+                                <img src="./assets/img/person-02.png" alt="Sarah Taylor"
+                                    class="hero__image hero__image--second">
+                            </div>
+                            <div class="hero__info-podcaster">
+                                <p class="hero__title">Sarah Taylor</p>
+                                <p class="hero__subtitle">Song podcaster</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 offset-lg-1 col-12">
+                        <div class="hero__content">
+                            <h1 class="hero__heading heading-1">A new era of
+                                <span class="underline">
+                                    <span class="underline-text">podcasting</span>
+                                    <img src="./assets/img/hero-underline.svg" alt=""
+                                        class="hero__underline-img underline-img">
+                                </span>
+                                for you
+                            </h1>
+                            <p class="hero__description para-1">Rebuilt for simplicity and speed, so you can spend more
+                                time
+                                discovering and listening to great podcasts.</p>
+                            <div class="hero__actions">
+                                <a href="#" class="btn-solid-1 hero__btn">Get Started</a>
+                                <a href="#" class="btn-text-1 hero__link">Listen now
+                                    <img src="./assets/icons/play.svg" alt="">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="directory">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-12 offset-lg-1 order-lg-1">
+                        <div class="directory__media">
+                            <div class="halo">
+                            </div>
+                            <img src="./assets/icons/apple-podcast.svg" alt="Apple Podcasts"
+                                class="directory__icon directory__icon--apple">
+                            <img src="./assets/icons/spotify.svg" alt="Spotify"
+                                class="directory__icon directory__icon--spotify">
+                            <img src="./assets/icons/soundcloud.svg"
+                                class="directory__icon directory__icon--soundcloud">
+                            <img src="./assets/icons/google-podcast.svg" alt="Google Podcasts"
+                                class="directory__icon directory__icon--google">
+                            <img src="./assets/icons/pocket.svg" class="directory__icon directory__icon--pocket">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 col-12">
+                        <div class="directory__content">
+                            <h2 class="heading-2">We are in the top podcast
+                                <span class="underline">
+                                    <span class="underline-text">directories</span>
+                                    <img src="./assets/img/directory-underline.svg" alt=""
+                                        class="directory__underline-img underline-img">
+                                </span>
+                            </h2>
+                            <p class="directory__desc para-2">Rebuilt for simplicity and speed, so you can spend more
+                                time discovering and listening to great podcasts. We are everywhere on the internet.</p>
+                            <a href="#" class="btn-solid-1 directory__btn">Listen now
+                                <img src="./assets/icons/play-02.svg" alt="">
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="category">
+            <div class="container">
+                <div class="category__top">
+                    <h2 class="heading-2">Listen by
+                        <span class="underline">
+                            <span class="underline-text">category</span>
+                            <img src="./assets/img/category-underline.svg" alt=""
+                                class="category__underline-img underline-img">
+                        </span>
+                    </h2>
+                    <p class="category__desc para-2">Listen all kind of podcasts you like by exploring categories. Make
+                        your day even better.</p>
+                </div>
+
+                <div class="category-list">
+                    <div class="row gy-lg-0 g-4">
+                        <div class="col-lg-4 col-12">
+                            <div class="category-card">
+                                <img src="./assets/img/category-01.png" alt="Education"
+                                    class="category-card__image category-card__image--large">
+                                <div class="category-card__overlay">
+                                    <a href="" class="category-card__btn btn-text-1">
+                                        <h3 class="category-card__title">Education</h3>
+                                        <img src="./assets/icons/next.svg" alt="">
+                                    </a>
+                                    <p class="category-card__info para-3">120 Podcasts Channel</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 col-12">
+                            <div class="row row-cols-2 g-4">
+                                <div class="col-md-7 col-12">
+                                    <div class="category-card">
+                                        <img src="./assets/img/category-02.png" alt="Healthcare"
+                                            class="category-card__image">
+                                        <div class="category-card__overlay">
+                                            <a href="" class="category-card__btn btn-text-1">
+                                                <h3 class="category-card__title">Healthcare</h3>
+                                                <img src="./assets/icons/next.svg" alt="">
+                                            </a>
+                                            <p class="category-card__info para-3">120 Podcasts Channel</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5 col-10 offset-1 offset-md-0">
+                                    <div class="category-card">
+                                        <img src="./assets/img/category-03.png" alt="Healthcare"
+                                            class="category-card__image">
+                                        <div class="category-card__overlay">
+                                            <a href="" class="category-card__btn btn-text-1">
+                                                <h3 class="category-card__title">Music</h3>
+                                                <img src="./assets/icons/next.svg" alt="">
+                                            </a>
+                                            <p class="category-card__info para-3">120 Podcasts Channel</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5 col-10 offset-1 offset-md-0">
+                                    <div class="category-card">
+                                        <img src="./assets/img/category-04.png" alt="Healthcare"
+                                            class="category-card__image">
+                                        <div class="category-card__overlay">
+                                            <a href="" class="category-card__btn btn-text-1">
+                                                <h3 class="category-card__title">Fashion</h3>
+                                                <img src="./assets/icons/next.svg" alt="">
+                                            </a>
+                                            <p class="category-card__info para-3">120 Podcasts Channel</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-7 col-12">
+                                    <div class="category-card">
+                                        <img src="./assets/img/category-05.png" alt="Healthcare"
+                                            class="category-card__image">
+                                        <div class="category-card__overlay">
+                                            <a href="" class="category-card__btn btn-text-1">
+                                                <h3 class="category-card__title">Comedy</h3>
+                                                <img src="./assets/icons/next.svg" alt="">
+                                            </a>
+                                            <p class="category-card__info para-3">120 Podcasts Channel</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#" class="btn-solid-1 category__btn">All category</a>
+            </div>
+        </section>
+
+        <section class="episode">
+            <div class="container">
+                <div class="episode__top">
+                    <h2 class="episode__heading heading-2">
+                        Our most
+                        <span class="underline">
+                            <span class="underline-text">popular</span>
+                            <img src="./assets/img/episode-underline.svg" alt=""
+                                class="episode__underline-img underline-img">
+                        </span> episodes
+                    </h2>
+                    <a href="#" class="episode__btn btn-solid-1">All episodes</a>
+                </div>
+
+                <div class="episode__slider">
+                    <div class="episode__slide">
+                        <div class="row row-cols-lg-2 g-4">
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-2.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-3.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-4.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="episode__slide">
+                        <div class="row row-cols-lg-2 g-4">
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="episode__slide">
+                        <div class="row row-cols-lg-2 g-4">
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="row row-cols-lg-2 align-items-center">
+                                    <div class="col">
+                                        <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                            class="episode-card__image">
+                                    </div>
+                                    <div class="col">
+                                        <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                        <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                        </h3>
+                                        <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                            to podcasting? The answer is...it depends.</p>
+                                        <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                                src="./assets/icons/play-03.svg" alt=""></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="episode__slider episode__slider--alt">
+                    <div class="episode__slide episode__slide--alt">
+                        <div class="row row-cols-lg-2 align-items-center gx-5">
+                            <div class="col">
+                                <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                    class="episode-card__image">
+                            </div>
+                            <div class="col">
+                                <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                </h3>
+                                <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                    to podcasting? The answer is...it depends.</p>
+                                <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                        src="./assets/icons/play-03.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="episode__slide episode__slide--alt">
+                        <div class="row row-cols-lg-2 align-items-center">
+                            <div class="col">
+                                <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                    class="episode-card__image">
+                            </div>
+                            <div class="col">
+                                <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                </h3>
+                                <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                    to podcasting? The answer is...it depends.</p>
+                                <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                        src="./assets/icons/play-03.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="episode__slide episode__slide--alt">
+                        <div class="row row-cols-lg-2 align-items-center">
+                            <div class="col">
+                                <img src="./assets/img/episode-1.png" alt="Episode 1"
+                                    class="episode-card__image">
+                            </div>
+                            <div class="col">
+                                <span class="episode-card__meta para-3">Episode3 - 1hr 25min</span>
+                                <h3 class="episode-card__title heading-3">Should you get outboard audio gear?
+                                </h3>
+                                <p class="episode-card__desc para-2">Is hardware really worth it when it comes
+                                    to podcasting? The answer is...it depends.</p>
+                                <a href="#" class="episode-card__btn btn-text-3">Listen now <img
+                                        src="./assets/icons/play-03.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+
+                <a href="" class="episode__btn--alt btn-solid-1">All episodes</a>
+            </div>
+        </section>
+
+        <section class="testimonial">
+            <div class="container">
+                <div class="testimonial__inner">    
+                    <div class="testimonial__slider">
+                        <div class="testimonial__slide">
+                            <div class="row align-items-center">
+                                <div class="col-lg-5 offset-lg-1 col-12 order-lg-1">
+                                    <img src="./assets/icons/quote.svg" alt="" class="testimonial__quote-icon">
+                                    <h2 class="testimonial__heading heading-2">
+                                        What our
+                                        <span class="underline">
+                                            <span class="underline-text">listeners</span>
+                                            <img src="./assets/img/testimonial-underline.svg" alt=""
+                                                class="testimonial__underline-img underline-img">
+                                        </span>
+                                        saying about us
+                                    </h2>
+                                    <p class="testimonial__desc para-2">
+                                        Whoa whoa, let me take some notes! A wealth of audio knowledge. Every episode is
+                                        a gem! I’ve upped my game considerably since I started listening. Really a
+                                        wonderful platform for podcasts.
+                                    </p>
+                                    <span class="testimonial__author para-3">Scott Adams</span>
+                                </div>
+                                <div class="col-lg-6 col-12">
+                                    <div class="testimonial__media">
+                                        <img src="./assets/img/testimonial-01.png" alt="Listener 1"
+                                            class="testimonial__img testimonial__img--small">
+                                        <img src="./assets/img/testimonial-02.png" alt="Listener 2"
+                                            class="testimonial__img testimonial__img--large">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dots testimonial__dots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>        
+                    <div class="halo testimonial__halo"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="subscribe">
+            <div class="container subscribe__container">
+                <div class="subscribe__inner">
+                    <img src="./assets/img/decor-02.svg" alt="" class="subscribe__decor subscribe__decor-01">
+                    <img src="./assets/img/decor-03.svg" alt="" class="subscribe__decor subscribe__decor-02">
+                    <img src="./assets/img/decor-04.svg" alt="" class="subscribe__decor subscribe__decor-03">
+
+                    <div class="subscribe__content">
+                        <div class="row align-items-center">
+                            <div class="col-lg-4 offset-lg-1 col-12">
+                                <h2 class="subscribe__heading heading-2">
+                                    Subscribe and get
+                                    <span class="underline">
+                                        <span class="underline-text">update</span>
+                                        <img src="./assets/img/subscribe-underline.svg" alt=""
+                                            class="subscribe__underline-img underline-img">
+                                    </span>
+                                    regularly
+                                </h2>
+                            </div>
+                            <div class="col-lg-5 offset-lg-1 col-12">
+                                <p class="subscribe__desc para-2">
+                                    Rebuilt for simplicity and speed, so you can spend more time discovering and
+                                    listening to great podcasts. Get all the updates of latest podcasts.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="subscribe__form">
+                        <div class="row">
+                            <div class="col-lg-4 offset-lg-1 col-12">
+                                <input type="text" class="subscribe__input subscribe__input--name para-2"
+                                    placeholder="Your name">
+                            </div>
+                            <div class="col-lg-4 col-12">
+                                <input type="email" class="subscribe__input subscribe__input--email para-2"
+                                    placeholder="Your email adress">
+                            </div>
+                            <div class="col-lg-2 col-12">
+                                <button type="submit" class="subscribe__btn btn-solid-1">Subscribe</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <a href="/">
+                        <img src="./assets/img/logo.svg" alt="Babble Logo">
+                    </a>
+                    <p class="footer__copyright para-2">Copyright © 2022 UIHUT all rights reserved.</p>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="18" cy="18" r="18" fill="currentColor" />
+                                <path
+                                    d="M19.142 24.8488V18.0346H21.19L21.4615 15.6363H19.142L19.1455 14.4359C19.1455 13.8103 19.2088 13.4753 20.1667 13.4753H21.4471V11.0767H19.3987C16.9381 11.0767 16.0722 12.24 16.0722 14.1967V15.6365H14.5384V18.035H16.0722V24.7521C16.6698 24.8638 17.2875 24.9228 17.92 24.9228C18.3286 24.9228 18.7368 24.8981 19.142 24.8488Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="18" cy="18" r="18" fill="currentColor" />
+                                <path
+                                    d="M11.0768 12.6851C11.0768 12.2188 11.2405 11.8342 11.5679 11.5312C11.8954 11.2282 12.3211 11.0767 12.845 11.0767C13.3595 11.0767 13.7758 11.2258 14.0939 11.5242C14.4214 11.8319 14.5851 12.2328 14.5851 12.727C14.5851 13.1746 14.4261 13.5475 14.108 13.8459C13.7805 14.1536 13.3502 14.3074 12.8169 14.3074H12.8029C12.2883 14.3074 11.872 14.1536 11.5539 13.8459C11.2358 13.5382 11.0768 13.1512 11.0768 12.6851ZM11.2592 24.9228V15.5802H14.3746V24.9228H11.2592ZM16.1007 24.9228H19.2161V19.706C19.2161 19.3797 19.2535 19.1279 19.3283 18.9508C19.4593 18.6338 19.6581 18.3657 19.9248 18.1466C20.1914 17.9275 20.5258 17.8179 20.9281 17.8179C21.976 17.8179 22.4999 18.5219 22.4999 19.9298V24.9228H25.6152V19.5662C25.6152 18.1862 25.2878 17.1396 24.6329 16.4263C23.978 15.713 23.1126 15.3564 22.0368 15.3564C20.8299 15.3564 19.8897 15.8739 19.2161 16.9088V16.9368H19.202L19.2161 16.9088V15.5802H16.1007C16.1194 15.8785 16.1288 16.8063 16.1288 18.3634C16.1288 19.9205 16.1194 22.107 16.1007 24.9228Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="18" cy="18" r="18" fill="currentColor" />
+                                <path
+                                    d="M27 12.7158C26.3306 12.9938 25.6174 13.1781 24.8737 13.2675C25.6388 12.8351 26.2226 12.1556 26.4971 11.3365C25.7839 11.7391 24.9964 12.0235 24.1571 12.1822C23.4799 11.4995 22.5146 11.0767 21.4616 11.0767C19.4186 11.0767 17.7739 12.6466 17.7739 14.5712C17.7739 14.8481 17.7986 15.1144 17.8594 15.3679C14.7915 15.2262 12.0769 13.8342 10.2533 11.7136C9.93487 12.2365 9.74813 12.8351 9.74813 13.4795C9.74813 14.6894 10.4062 15.762 11.3872 16.3829C10.7944 16.3723 10.2127 16.2093 9.72 15.9526C9.72 15.9633 9.72 15.9771 9.72 15.991C9.72 17.6887 10.9991 19.0989 12.6765 19.4238C12.3761 19.5015 12.0487 19.5388 11.709 19.5388C11.4727 19.5388 11.2342 19.526 11.0104 19.4791C11.4885 20.8627 12.8453 21.8799 14.4585 21.9129C13.203 22.8427 11.6089 23.4029 9.88313 23.4029C9.5805 23.4029 9.29025 23.3902 9 23.355C10.6346 24.353 12.5719 24.9228 14.661 24.9228C21.4515 24.9228 25.164 19.5974 25.164 14.9813C25.164 14.8268 25.1584 14.6777 25.1505 14.5297C25.8829 14.0376 26.4982 13.4231 27 12.7158Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4 class="footer__title heading-3">Linkes</h4>
+                        <ul class="footer__list">
+                            <li><a href="#" class="para-2">Home</a></li>
+                            <li><a href="#" class="para-2">Episodes</a></li>
+                            <li><a href="#" class="para-2">Trending</a></li>
+                            <li><a href="#" class="para-2">Category</a></li>
+                            <li><a href="#" class="para-2">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4 class="footer__title heading-3">Features</h4>
+                        <ul class="footer__list">
+                            <li><a href="#" class="para-2">Style guide</a></li>
+                            <li><a href="#" class="para-2">Instructions</a></li>
+                            <li><a href="#" class="para-2">Catelog</a></li>
+                            <li><a href="#" class="para-2">Your podcast</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4 class="footer__title heading-3">Company</h4>
+                        <ul class="footer__list">
+                            <li><a href="#" class="para-2">Privacy</a></li>
+                            <li><a href="#" class="para-2">Terms</a></li>
+                            <li><a href="#" class="para-2">Security</a></li>
+                            <li><a href="#" class="para-2">Cookies</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4 class="footer__title heading-3">Listen on</h4>
+                        <div class="footer__platforms">
+                            <a href="#"><img src="./assets/icons/spotify.svg" alt="Spotify"></a>
+                            <a href="#"><img src="./assets/icons/google-podcast.svg" alt="Google Podcast"></a>
+                            <a href="#"><img src="./assets/icons/soundcloud.svg" alt="Soundcloud"></a>
+                            <a href="#"><img src="./assets/icons/apple-podcast.svg" alt="Apple Podcast"></a>
+                            <a href="#"><img src="./assets/icons/pocket.svg" alt="Pocket"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const menuClose = document.getElementById('menuClose');
+        const responsiveMenu = document.getElementById('responsiveMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            responsiveMenu.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+        
+        menuClose.addEventListener('click', () => {
+            responsiveMenu.classList.remove('active');
+            document.body.style.overflow = ''; 
+        });
+    </script>
+    
+</body>
+
+</html>

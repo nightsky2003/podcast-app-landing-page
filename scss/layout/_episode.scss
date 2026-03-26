@@ -1,0 +1,101 @@
+@use "../abstracts";
+
+.episode {
+    padding: 100px 0;
+    background: abstracts.$color-1;
+
+    @include abstracts.respond(tablet) {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    &__top {
+        margin-bottom: 84px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__underline-img {
+        bottom: -6px;
+        left: 7px;
+    }
+
+    &__heading {
+        max-width: 390px;
+    }
+
+    &__btn {
+        background: abstracts.$color-4;
+
+        &--alt {
+            display: none;
+            background: abstracts.$color-4;
+
+            @include abstracts.respond(tablet) {
+                margin-top: 38px;
+                display: flex;    
+            }
+        }
+
+        @include abstracts.respond(tablet) {
+            display: none;
+        }
+    }
+
+    &__slider {
+        margin-bottom: 55px;
+        display: flex;
+        overflow: hidden;
+
+        @include abstracts.respond(tablet) {
+            display: none;
+            margin-bottom: 20px;
+        }
+
+        &--alt {
+            display: none;
+
+            @include abstracts.respond(tablet) {
+                display: flex;
+            }
+        }
+    }
+
+    &__slide {
+        flex-shrink: 0;
+        width: 100%;
+    }
+
+    &-card {
+        &__image {
+            width: 100%;
+            height: 286px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        
+        &__meta {
+            color: #FD6F1F;
+        }
+
+        &__title {
+            margin-top: 6px;
+        }
+
+        &__desc {
+            margin-top: 18px;
+        }
+
+        &__btn {
+            margin-top: 12px;
+            column-gap: 6px;
+            display: flex;
+            align-items: center;
+        }
+    }
+
+    &-list {
+        margin-bottom: 55px;
+    }
+}

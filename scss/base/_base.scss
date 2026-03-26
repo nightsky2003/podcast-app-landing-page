@@ -1,0 +1,42 @@
+@use '../abstracts';
+
+*, ::before, ::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: #fff;
+  color: abstracts.$color-4;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+input {
+  outline: none;
+  border: none;
+  padding: 0;
+}
